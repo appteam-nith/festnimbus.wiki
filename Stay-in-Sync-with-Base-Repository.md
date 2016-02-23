@@ -18,7 +18,7 @@
 
 4. Now try pulling from upstream again
   
-    `git pull up stream master`
+    `git pull upstream master`
 
 5. Now push this updated code to your forked repo
 
@@ -28,4 +28,4 @@
 
     `git stash pop`
 
-7. Solve the conflicts and after work is done push to your repo and create pull request as explained above.
+7. Solve the conflicts (if any) and after work is done push to your repo and create pull request as explained above.
