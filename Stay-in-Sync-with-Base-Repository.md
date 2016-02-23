@@ -1,3 +1,5 @@
+##How to stay in Sync with the Base repository (appteam nith festnumbus)
+
 1. Add upstream remote handle
   
     `git remote add upstream https://github.com/appteam-nith/festnimbus.git`
